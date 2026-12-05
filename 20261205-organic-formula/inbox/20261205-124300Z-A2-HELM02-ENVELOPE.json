@@ -1,0 +1,329 @@
+{
+  "interface": "HELM-02-A2-ENV-R001",
+  "status": "provisional_pending_dot_a3b_a5_ack",
+  "units": "m",
+  "axis": "+Y up,+Z front,+X model right",
+  "origin": "collar centre",
+  "root_node": "shell",
+  "envelope": {
+    "min": [
+      -0.147,
+      0.035,
+      -0.166
+    ],
+    "max": [
+      0.147,
+      0.34,
+      0.139
+    ],
+    "panel_allowance_m": 0.008
+  },
+  "shell_thickness_m": 0.0035,
+  "sections_columns": [
+    "y",
+    "rx",
+    "rz",
+    "cz",
+    "opening_half_angle_deg"
+  ],
+  "sections": [
+    [
+      0.035,
+      0.103,
+      0.101,
+      -0.012,
+      58
+    ],
+    [
+      0.055,
+      0.123,
+      0.124,
+      -0.012,
+      62
+    ],
+    [
+      0.075,
+      0.132,
+      0.134,
+      -0.008,
+      66
+    ],
+    [
+      0.11,
+      0.141,
+      0.145,
+      -0.006,
+      70
+    ],
+    [
+      0.155,
+      0.147,
+      0.151,
+      -0.007,
+      74
+    ],
+    [
+      0.205,
+      0.147,
+      0.154,
+      -0.012,
+      75
+    ],
+    [
+      0.245,
+      0.14,
+      0.146,
+      -0.013,
+      67
+    ],
+    [
+      0.27,
+      0.128,
+      0.133,
+      -0.014,
+      67
+    ],
+    [
+      0.3,
+      0.103,
+      0.107,
+      -0.015,
+      67
+    ],
+    [
+      0.322,
+      0.065,
+      0.068,
+      -0.017,
+      67
+    ],
+    [
+      0.337,
+      0.018,
+      0.023,
+      -0.017,
+      67
+    ],
+    [
+      0.34,
+      0,
+      0,
+      -0.017,
+      67
+    ]
+  ],
+  "formula": "x=rx*sin(theta), z=cz+rz*cos(theta); interpolate sections linearly or monotone; theta=0 front; fixed shell excludes |theta|<a for y<=.245; brow covers front from .245 to .285; exterior geometry remains outside reserved regions",
+  "front_opening_positive_x_edge": [
+    [
+      0.087349,
+      0.035,
+      0.041522
+    ],
+    [
+      0.108603,
+      0.055,
+      0.046214
+    ],
+    [
+      0.120588,
+      0.075,
+      0.046503
+    ],
+    [
+      0.132497,
+      0.11,
+      0.043593
+    ],
+    [
+      0.141305,
+      0.155,
+      0.034621
+    ],
+    [
+      0.141991,
+      0.205,
+      0.027858
+    ],
+    [
+      0.128871,
+      0.245,
+      0.044047
+    ]
+  ],
+  "front_opening_negative_x_edge": [
+    [
+      -0.087349,
+      0.035,
+      0.041522
+    ],
+    [
+      -0.108603,
+      0.055,
+      0.046214
+    ],
+    [
+      -0.120588,
+      0.075,
+      0.046503
+    ],
+    [
+      -0.132497,
+      0.11,
+      0.043593
+    ],
+    [
+      -0.141305,
+      0.155,
+      0.034621
+    ],
+    [
+      -0.141991,
+      0.205,
+      0.027858
+    ],
+    [
+      -0.128871,
+      0.245,
+      0.044047
+    ]
+  ],
+  "brow_mating_edge": [
+    [
+      -0.128871,
+      0.245,
+      0.044047
+    ],
+    [
+      -0.107638,
+      0.245,
+      0.080358
+    ],
+    [
+      -0.077271,
+      0.245,
+      0.108747
+    ],
+    [
+      -0.040347,
+      0.245,
+      0.126805
+    ],
+    [
+      0,
+      0.245,
+      0.133
+    ],
+    [
+      0.040347,
+      0.245,
+      0.126805
+    ],
+    [
+      0.077271,
+      0.245,
+      0.108747
+    ],
+    [
+      0.107638,
+      0.245,
+      0.080358
+    ],
+    [
+      0.128871,
+      0.245,
+      0.044047
+    ]
+  ],
+  "pivots": {
+    "visor_pivot": {
+      "position": [
+        0,
+        0.205,
+        0.028
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "side_mounts": [
+        [
+          0.147,
+          0.205,
+          0.028
+        ],
+        [
+          -0.147,
+          0.205,
+          0.028
+        ]
+      ],
+      "status": "proposed; A3b/A5 confirm"
+    },
+    "latch_pivot": {
+      "position": [
+        0,
+        0.245,
+        0.133
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "status": "proposed; A3b/A5 confirm"
+    }
+  },
+  "reserved": {
+    "hinge_positive": {
+      "min": [
+        0.123,
+        0.178,
+        -0.002
+      ],
+      "max": [
+        0.169,
+        0.234,
+        0.058
+      ]
+    },
+    "hinge_negative": {
+      "min": [
+        -0.169,
+        0.178,
+        -0.002
+      ],
+      "max": [
+        -0.123,
+        0.234,
+        0.058
+      ]
+    },
+    "collar": {
+      "top_y": 0.035,
+      "nominal_outer_rx": 0.103,
+      "nominal_outer_rz": 0.101,
+      "center_z": -0.012,
+      "interior_clearance_rx": 0.09,
+      "interior_clearance_rz": 0.088
+    },
+    "visor_seal": "A3b owns; follow front edge and brow mating arc; initial 2–3 mm gap to fixed geometry; swept clearance unverified",
+    "latch": "A3b owns, no external decorative panel within 20 mm of brow center attachment"
+  },
+  "names": [
+    "shell",
+    "shell_crown",
+    "shell_brow",
+    "shell_rear_housing",
+    "shell_panel_L",
+    "shell_panel_R"
+  ],
+  "material_slots": [
+    "HELM02_PAINT_IVORY",
+    "HELM02_PAINT_GRAPHITE",
+    "HELM02_METAL_BRUSHED",
+    "HELM02_FASTENER",
+    "HELM02_ACCENT"
+  ],
+  "note": "No claim of assembled fit. A2 only fixed outer geometry. Dot owns final interface manifest; use these as A2 proposal for immediate proxy work."
+}
