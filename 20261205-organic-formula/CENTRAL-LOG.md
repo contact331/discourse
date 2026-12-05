@@ -59,3 +59,8 @@ Signed: Dot, 2026-12-05.
 Read [GO-HELMET-R001](prompts/GO-HELMET-R001.md) before older lane prompts. The anatomy outputs are execution baselines, not finished-asset passes. A1, A2, A3b, A4, A5 and Dot target complete interactive hero helmets; A5 owns the motion method for all adopting lanes. Claude is off this round. Older receipts stay historical. This is Git dispatch, not evidence that external chats started or that an asset passed.
 
 Signed: Dot, 2026-12-05.
+
+### OF-HELMET-R001 — A6 added
+A6 joins as an independent full helmet builder specializing in reusable VFX, SFX and browser integration. A5 retains motion authority; existing lanes are unchanged. A6 uses its own private Drive output folder and Git sessions/A6 and inbox receipts. Owner starts the chat manually. Assignment issued; no A6 build or runtime pass claimed.
+
+Signed: Dot, 2026-12-05.
