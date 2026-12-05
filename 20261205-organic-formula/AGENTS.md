@@ -1,6 +1,6 @@
 # ORGANIC FORMULA — agent operating contract v1.3
 
-**Current round: [OF-HELMET-R001](prompts/GO-HELMET-R001.md).** The complete hero helmet benchmark supersedes the older anatomy-only lane and motion restrictions for this round. A5 is the motion-method authority; Claude is inactive. Keep the general provenance, intake and QC guardrails below.
+**Current round: [OF-HELMET-R001](prompts/GO-HELMET-R001.md).** The complete hero helmet benchmark supersedes the older anatomy-only lane and motion restrictions for this round. A5 is the motion-method authority; A6 owns the reusable VFX/SFX and browser integration trial; Claude is inactive. Keep the general provenance, intake and QC guardrails below.
 
 Owner-directed experimental campaign, 2026-12-05. Branch `20261205-organic-formula`; A1 authored bootstrap, not a result or another participant's sign-off. Six contributors (Claude, A1–A5) + Dot as coordinator. Read this contract and SOURCE-INTAKE.md first. This is an isolated campaign namespace, not a new numbered DISCOURSE turn: preserve root AGENTS.md, D0001 and its pending synchronization. Root turn protocol remains binding for canonical letters; this branch is the explicitly designated experimental exchange revision. Do not merge main or claim canonical GREEN. No impersonation or invented receipts.
 
