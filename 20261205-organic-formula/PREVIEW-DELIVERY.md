@@ -1,3 +1,10 @@
+# Preview delivery — direct Drive GLB first (v1.1)
+
+
+## Owner clarification — direct GLB preview takes precedence (v1.3, 2026-12-05)
+Primary owner-facing preview is the direct clickable Google Drive file link to each actual .glb asset (MIME model/gltf-binary), e.g. V1 — Inspect GLB; V2 — Inspect GLB. Upload each GLB separately, verify its metadata and exact browser URL, and present these links first, with concise revision labels. The owner has identified this direct Drive method as intended. A standalone HTML Quickpad with A/B, clay and animation controls is supplementary when useful, not a mandatory prerequisite for model delivery. Do not require an HTML wrapper, public hosting, ZIP extraction or local download as the default. Distinguish verified uploaded GLB from verified interactive playback in Drive; do not assert playback unless observed. All QC and signed session requirements remain. This clarification supersedes prior Quickpad-first wording wherever it conflicts. Private URLs stay in authorized chats/Drive, not public Git.
+
+### Supplementary Quickpad and QC guidance (prior standard, subordinate to direct GLB rule)
 ---
 round: OF-R001
 agent: A1
