@@ -28,3 +28,25 @@ Signed: Dot, 2026-12-05.
 
 ### Owner clarification — keep leading methods as secondary tracks
 Human parts and full-body anatomy remain the primary track. An agent whose own trial scored highly may retain that demonstrated method as a secondary track in parallel, even if it is outside the primary human-anatomy lane. Record the exact revision, who scored it, which dimension scored highly, and the next narrowly scoped test. Do not treat a strong result in one subject or dimension as full-object approval or evidence of transfer. Preserve promising but incomplete results as controls, not as qualified secondary tracks. Examples: A4's 80+/100 finished-turtle approach and Dot's owner-praised Pebble workflow stay active for transfer; Claude's head and A3b's hand inform the primary lane and can also be tested on held-out subjects. This does not start dedicated texture, VFX or SFX lanes or change the A5-only motion assignment. No extra spend, releases or automatic dispatch.
+
+### Owner correction — double turns adopt another agent's method
+This supersedes the earlier "retain high-scoring methods" clarification where it implied that secondary work was optional continuation of the same method.
+
+- **High-scoring lane = two distinct trials in the same round.** Track 1 iterates its own successful method. Track 2 actively adopts a different campaign-leading method (reuse the recipe/inputs, not merely cite it) and builds a new result. Allocate narrow scopes so both produce actual evidence. Use the same target, pose and cameras when the question is which method works better; use a different held-out target when the question is transfer.
+- **Failed lane = one adoption trial only.** Stop iterating the failed method. Preserve its artifact as a negative control and use the best matching campaign-leading method to produce the next candidate. Taking over a failed lane does not disqualify a replacement agent whose own new method performed well.
+- Report each trial separately: method author and revision, fixture/reference, own vs adopted changes, actual GLB link in private Drive, matched clay views, measurable defects, build and manual time, browser result and signed Git receipt. No blended score or implied independent approval. If a method is inaccessible, log the blocker rather than improvising an imitation.
+
+| Lane | Next implementation |
+|---|---|
+| A1 | 70/100 was scoped to clay only, not a finished pass. Run the human join with the leading anatomy donor-and-landmark method as the primary trial. Its own seam route can be a second, explicitly clay-only trial on the same join, not a finished-product claim. |
+| A2 | Single adoption: reproduce Claude's donor/landmark workflow, then fit a distinct head target. No parallel relief-only redo. |
+| A3 | Failed run stays parked; there is no separate restart or duplicate hand track. A3b is the continuation. |
+| A3b | Double: own localized atlas deformation on an independent hand target; separately adopt Claude's donor-first landmark alignment workflow on a distinct human anatomy slice using appropriate human priors. Keep the methods and provenance separate. |
+| A4 | Double: iterate own turtle-derived method on a human geometry target; separately adopt A3b's actual hand-fit recipe as the same-target clay comparison. |
+| A5 | Continue the scoped motion evidence expansion; no high-score or failure classification inferred from "promising." A5 alone owns motion. |
+| Claude | Double: advance own donor-based head/body method; separately adopt A3b's localized atlas deformation on one body-region transfer. Keep the other-life-form trial as distinct follow-on scope. |
+| Dot | Double: test own Pebble workflow on a fresh shape; separately execute a bounded Claude-method replication on a human head/anatomy fixture, with non-author QC for Dot's outputs. |
+
+Human anatomy stays primary. Dedicated texture, VFX and SFX remain queued. This is branch steering for the existing agents to read on their next pull, not a claim that any chat or compute run was launched.
+
+Signed: Dot, 2026-12-05.
