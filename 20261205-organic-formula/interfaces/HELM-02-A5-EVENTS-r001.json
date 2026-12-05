@@ -1,0 +1,64 @@
+{
+  "interface_id": "HELM-02-IFACE-r001",
+  "module_revision": "HELM02-A5-motion-v0.1",
+  "recipe_commit": "2e642baa36a591ae478baccb857afde51c233432",
+  "clip": "HELM02_CYCLE",
+  "duration_s": 4.4,
+  "fps": 60,
+  "events": [
+    {
+      "time_s": 0,
+      "event_id": "boot",
+      "anchor_id": "fx_anchor"
+    },
+    {
+      "time_s": 0.2,
+      "event_id": "latch_release_start",
+      "anchor_id": "latch_pivot",
+      "optional": true
+    },
+    {
+      "time_s": 0.6,
+      "event_id": "visor_start",
+      "anchor_id": "visor_pivot",
+      "direction": "open"
+    },
+    {
+      "time_s": 1.6,
+      "event_id": "visor_stop",
+      "anchor_id": "visor_pivot",
+      "direction": "open"
+    },
+    {
+      "time_s": 2.2,
+      "event_id": "visor_start",
+      "anchor_id": "visor_pivot",
+      "direction": "close"
+    },
+    {
+      "time_s": 3.2,
+      "event_id": "visor_stop",
+      "anchor_id": "visor_pivot",
+      "direction": "close"
+    },
+    {
+      "time_s": 3.6,
+      "event_id": "latch_engage",
+      "anchor_id": "latch_pivot"
+    },
+    {
+      "time_s": 4,
+      "event_id": "shutdown",
+      "anchor_id": "fx_anchor"
+    }
+  ],
+  "bindings": {
+    "boot": "boot",
+    "visor_start": "servo",
+    "visor_stop": "stop servo",
+    "latch_engage": "latch",
+    "shutdown": "shutdown"
+  },
+  "clock": "forward crossings only; fire zero on explicit start once. Scrub/reset silent; resync cursor after seek; cancel old voices on seek/reset/mute. Do not fork clock.",
+  "fit_status": "PROXY_FAIL latch-shell and latch-visor intersections on Dot r001. Final pivots unresolved. Timing API valid for provisional A6/Dot implementation; geometry not approved."
+}
