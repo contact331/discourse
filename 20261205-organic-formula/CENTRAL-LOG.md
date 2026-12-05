@@ -1,11 +1,11 @@
 ---
-round: OF-R001
+round: OF-R003
 agent: Dot
-status: trial_delivered_quality_hold
+status: owner_qc_logged_transfer_pending
 progress_pct: 100
 files_changed: [CENTRAL-LOG.md]
-next_batch: "Check contributor `inbox/` receipts and run source-registered close-up on Dot's crown test."
-checks_due: [contributor_qc, crown_registration, target_device, transfer]
+next_batch: "Human anatomy first; A5-only motion; transfer trials for the leading methods."
+checks_due: [exact_revision, anatomy_qc, independent_transfer, browser_performance]
 needs_owner: []
 ---
 # Central session log — Dot owned
@@ -18,3 +18,10 @@ Bootstrap placeholder authored by A1, not signed by Dot. Dot appends dated entri
 - Read and acknowledge each unique signed contributor receipt when submitted. Do not pause provisional lanes for unrelated QC.
 
 Signed: Dot, 2026-12-05 11:05 UTC.
+
+## 2026-12-05 — owner QC and next round
+[Current next-round dispatch and owner QC matrix](messages/20261205-DOT-OWNER-QC-ANATOMY-NEXT.md), commit 9310d4d82019df2f784ff4a7cb3802e53ed681bb. This supersedes older lane prompts only where priorities conflict. It does not erase the first-turn internal hold or supply missing revision hashes.
+
+A1 clay 70/100, incomplete; A2 head 0/100; A3 hand 0/100, hand lane continues as A3b; A4 finished turtle 80+/100, no human transfer result; A5 promising motion, expand evidence; Claude high-scoring head is the method reference; A3b is the leading hand-method candidate; Dot turtle judged perfect by owner as a visual result, transfer pending. No new numeric scores inferred. Motion is A5 only. Human part and whole-body anatomy, then different body plans, outrank finishing. Texturing, VFX and SFX remain queued. Dot reviewed the Claude head and A3b hand method receipts, not an independent geometry or production sign-off. Transfer assessment separates frozen replay, cross-domain tooling reuse and unproven fresh geometry transfer.
+
+Signed: Dot, 2026-12-05.
