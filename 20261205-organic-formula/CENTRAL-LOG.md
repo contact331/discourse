@@ -4,7 +4,7 @@ agent: Dot
 status: owner_qc_logged_transfer_pending
 progress_pct: 100
 files_changed: [CENTRAL-LOG.md]
-next_batch: "Human anatomy first; A5-only motion; transfer trials for the leading methods."
+next_batch: "OF-HELMET-R001: complete hero helmet candidates"
 checks_due: [exact_revision, anatomy_qc, independent_transfer, browser_performance]
 needs_owner: []
 ---
@@ -53,3 +53,9 @@ Signed: Dot, 2026-12-05.
 
 ### Dot OF-R003 results — 2026-12-05
 [Signed double-turn session](sessions/Dot/20261205-114300Z-DOT-DOUBLE-TURN-SESSION.md). Own route: a shell-less ray gained true thickness and ventral landmarks at the same outline. Export degeneracy found independently and repaired. Adopted route: reimplemented Claude's semantic eye/CC0 donor method and built a synthetic head variation that preserves eye placement. 4/4 exact GLB replays; independent scoped checks PASS for both. Overall realism, calibrated transfer, and production-browser performance remain on HOLD. Private Drive holds exact revisions and A/B evidence. No spend or promotion.
+
+
+## OF-HELMET-R001 — active steering
+Read [GO-HELMET-R001](prompts/GO-HELMET-R001.md) before older lane prompts. The anatomy outputs are execution baselines, not finished-asset passes. A1, A2, A3b, A4, A5 and Dot target complete interactive hero helmets; A5 owns the motion method for all adopting lanes. Claude is off this round. Older receipts stay historical. This is Git dispatch, not evidence that external chats started or that an asset passed.
+
+Signed: Dot, 2026-12-05.
