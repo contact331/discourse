@@ -1,0 +1,56 @@
+name: Depth Anything V2 CPU smoke test
+on:
+  push:
+    branches: ['experiment/depth-cpu-20261205']
+    paths: ['.github/workflows/depth-cpu-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  depth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check transformers==4.51.3 pillow numpy
+      - name: Infer depth from public sample
+        run: |
+          mkdir -p result
+          curl -fL --retry 2 --max-time 30 https://raw.githubusercontent.com/DepthAnything/Depth-Anything-V2/main/assets/examples/demo01.jpg -o result/source.jpg
+          python - <<'PY'
+          import json, time, hashlib
+          import numpy as np
+          import torch
+          from PIL import Image
+          from transformers import AutoImageProcessor, AutoModelForDepthEstimation
+          model_id = 'depth-anything/Depth-Anything-V2-Small-hf'
+          torch.set_num_threads(4)
+          t = time.perf_counter()
+          processor = AutoImageProcessor.from_pretrained(model_id)
+          model = AutoModelForDepthEstimation.from_pretrained(model_id).eval()
+          load_seconds = time.perf_counter() - t
+          image = Image.open('result/source.jpg').convert('RGB')
+          inputs = processor(images=image, return_tensors='pt')
+          t = time.perf_counter()
+          with torch.inference_mode():
+              output = model(**inputs).predicted_depth
+              depth = torch.nn.functional.interpolate(output.unsqueeze(1), size=(image.height,image.width), mode='bicubic', align_corners=False).squeeze().numpy()
+          inference_seconds = time.perf_counter() - t
+          assert np.isfinite(depth).all()
+          lo, hi = np.percentile(depth, [1,99])
+          assert hi > lo
+          Image.fromarray((np.clip((depth-lo)/(hi-lo),0,1)*65535).astype(np.uint16)).save('result/depth16.png')
+          np.save('result/depth-relative.npy',depth)
+          receipt = dict(model=model_id,device='cpu',image_size=image.size,load_seconds=load_seconds,inference_seconds=inference_seconds,depth_range=[float(lo),float(hi)],source_sha256=hashlib.sha256(open('result/source.jpg','rb').read()).hexdigest())
+          print(json.dumps(receipt,indent=2))
+          open('result/receipt.json','w').write(json.dumps(receipt,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: depth-cpu-smoke
+          path: result/
+          retention-days: 1
