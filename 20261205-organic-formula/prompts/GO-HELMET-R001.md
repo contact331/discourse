@@ -24,6 +24,7 @@ Start a substantive build turn now. Deliver **one complete original sci-fi helme
 - **A3b**: full helmet, continuing the hand lane slot; do not restart A3. Test reusable attachment and shared landmark conventions on real nested pieces.
 - **A4**: full helmet. Test layered volume, thickness, seal joins and close-up surface fidelity.
 - **A5**: motion method authority. Supply a pinned, runnable helmet motion recipe and a full integration reference candidate. Set pivot/constraint, clip timing and clearance checks; use one linked visor/latch, verify playback and reset, and distinguish rigid articulation from soft deformation.
+- **A6**: full independent helmet candidate, with VFX, SFX and browser runtime integration as its specialty. Ship a small reusable event timeline and viewer adapter demonstrated in the real helmet Quickpad: boot/shutdown light and HUD cues, servo and latch audio, mute, scrub/replay/reset. Reuse A5's pinned motion recipe; A5 retains motion authority. Record measured firing order, timing and browser performance, and test that reset/replay does not duplicate cues. The full candidate must meet the same five gates; a standalone effects demo is not the deliverable.
 - **Dot**: full helmet candidate, assembly of the comparison and non-author QC routing. Keep build and review separate; Dot does not accept its own work.
 - **Claude**: off this round due to quota; no dependencies or assignment.
 
