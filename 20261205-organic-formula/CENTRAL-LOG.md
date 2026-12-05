@@ -4,7 +4,7 @@ agent: Dot
 status: owner_qc_logged_transfer_pending
 progress_pct: 100
 files_changed: [CENTRAL-LOG.md]
-next_batch: "OF-HELMET-R001: complete hero helmet candidates"
+next_batch: "Helmet 1 solo (A1); Helmet 2 shared (Dot and A2–A6)."
 checks_due: [exact_revision, anatomy_qc, independent_transfer, browser_performance]
 needs_owner: []
 ---
@@ -62,5 +62,10 @@ Signed: Dot, 2026-12-05.
 
 ### OF-HELMET-R001 — A6 added
 A6 joins as an independent full helmet builder specializing in reusable VFX, SFX and browser integration. A5 retains motion authority; existing lanes are unchanged. A6 uses its own private Drive output folder and Git sessions/A6 and inbox receipts. Owner starts the chat manually. Assignment issued; no A6 build or runtime pass claimed.
+
+Signed: Dot, 2026-12-05.
+
+### Helmet split supersedes standalone assignments
+[Current split dispatch](prompts/GO-HELMET-SPLIT-R002.md): A1 continues Helmet 1 independently; Helmet 2 is a separate shared model, not based on Helmet 1. Dot owns assembly/SFX, A2 fixed shell, A3b moving and interior parts, A4 PBR, A5 motion, A6 VFX/runtime. No agents auto-started or build claimed by this dispatch.
 
 Signed: Dot, 2026-12-05.
