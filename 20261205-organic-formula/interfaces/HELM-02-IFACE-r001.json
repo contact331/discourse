@@ -1,0 +1,69 @@
+{
+  "id": "HELM-02-IFACE-r001",
+  "status": "proxy_only",
+  "coordinates": {
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "handedness": "right",
+    "origin": "collar centre",
+    "transforms": "parent-local; positive unit scale at module anchors"
+  },
+  "root": "helm02_root",
+  "parents": {
+    "shell": "helm02_root",
+    "seal": "helm02_root",
+    "collar": "helm02_root",
+    "interior": "helm02_root",
+    "visor_pivot": "helm02_root",
+    "visor": "visor_pivot",
+    "latch_pivot": "helm02_root",
+    "latch": "latch_pivot",
+    "fx_anchor": "helm02_root"
+  },
+  "owners": {
+    "assembly_and_sfx": "Dot",
+    "outer_shell": "A2",
+    "mating_components": "A3b",
+    "materials": "A4",
+    "motion_and_timing": "A5",
+    "visual_effects_and_runtime": "A6"
+  },
+  "event_contract": {
+    "clock": "A5 clip sampler; seconds, relative to clip start",
+    "fields": [
+      "time_s",
+      "event_id",
+      "anchor_id"
+    ],
+    "ids": [
+      "boot",
+      "visor_start",
+      "latch_engage",
+      "visor_stop",
+      "shutdown"
+    ],
+    "visor_start_payload": {
+      "direction": [
+        "open",
+        "close"
+      ]
+    },
+    "playback": "Dispatch forward crossings only; fire zero on explicit start once. Scrub/reset silent; resync cursor after seek; cancel old voices on seek/reset/mute. Do not fork clock."
+  },
+  "pending_production": [
+    "A2/A3b actual shell-to-seal and visor-to-hinge landmarks",
+    "A5 actual axis, closed/open poses, clearance, timing and contact manifest",
+    "A4 mesh/material slot names",
+    "A6 integrated runtime check"
+  ],
+  "module_receipt_required": [
+    "interface_id",
+    "module_revision",
+    "sha256",
+    "nodes",
+    "fit_landmarks_m",
+    "dependencies",
+    "checks"
+  ]
+}
