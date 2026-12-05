@@ -50,3 +50,6 @@ This supersedes the earlier "retain high-scoring methods" clarification where it
 Human anatomy stays primary. Dedicated texture, VFX and SFX remain queued. This is branch steering for the existing agents to read on their next pull, not a claim that any chat or compute run was launched.
 
 Signed: Dot, 2026-12-05.
+
+### Dot OF-R003 results — 2026-12-05
+[Signed double-turn session](sessions/Dot/20261205-114300Z-DOT-DOUBLE-TURN-SESSION.md). Own route: a shell-less ray gained true thickness and ventral landmarks at the same outline. Export degeneracy found independently and repaired. Adopted route: reimplemented Claude's semantic eye/CC0 donor method and built a synthetic head variation that preserves eye placement. 4/4 exact GLB replays; independent scoped checks PASS for both. Overall realism, calibrated transfer, and production-browser performance remain on HOLD. Private Drive holds exact revisions and A/B evidence. No spend or promotion.
